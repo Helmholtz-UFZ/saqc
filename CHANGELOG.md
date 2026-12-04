@@ -7,16 +7,25 @@ SPDX-License-Identifier: GPL-3.0-or-later
 # Changelog
 
 ## Unreleased
-[List of commits](https://git.ufz.de/rdm-software/saqc/-/compare/v2.10.0..main)
+[List of commits](https://git.ufz.de/rdm-software/saqc/-/compare/v2.10.1..main)
 ### Added
-- `transferFlags` inner-join-aligns source and targe 
 ### Changed
-- `flagging` functions append and align squeezed columns of their flags output to `target`, if `target` is given 
-- `transferFlags`does not append nan columns to target history no more (for squeeze=False)
 ### Removed
 ### Fixed
-- BUGFIX: appending to empty target implicitly via *source-target* workflow now does not fail no more for empty target
-- search space for `FitFlagRange` parameters is now constraint to valid parameterspace 
+### Deprecated
+
+
+## [2.10.1](https://git.ufz.de/rdm-software/saqc/-/tags/v2.10.0) - 2026-12-04
+[List of commits](https://git.ufz.de/rdm-software/saqc/-/compare/v2.10.0..v2.10.1)
+### Added
+- `transferFlags` inner-join-aligns source and target
+### Changed
+- `flagging` functions append and align squeezed columns of their flags output to `target`, if `target` is given
+- `transferFlags`does not append nan columns to target history (for squeeze=False)
+### Removed
+### Fixed
+- Appending to empty target implicitly via *source-target* workflow does not fail for empty target
+- Search space for `FitFlagRange` parameters is now constraint to valid parameterspace
 ### Deprecated
 
 
